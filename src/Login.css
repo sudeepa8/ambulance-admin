@@ -1,0 +1,176 @@
+.login-wrapper-split {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left side image with overlay */
+.login-image-side {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-side-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.8);
+  transition: transform 0.5s ease;
+}
+
+.login-side-img:hover {
+  transform: scale(1.05);
+}
+
+/* Overlay logo + text */
+.overlay-content {
+  position: absolute;
+  top:10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #1e5bd3;
+}
+
+.overlay-logo {
+  width: 200px;
+  margin-bottom:-60px;
+}
+
+.overlay-content h1 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.overlay-content p {
+  font-size: 0.9rem;
+  color: #1d8ab6;
+}
+
+/* Right side login form */
+.login-form-side {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(61, 153, 234, 0.6), rgba(10, 10, 10, 0.8));
+}
+
+.login-form {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 40px 30px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+}
+
+/* Existing input, password, toggle styles remain same */
+
+.login-form h2 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.input-group label {
+  color: #eee;
+  margin-bottom: 6px;
+  display: block;
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.input-group input::placeholder {
+  color: #ddd;
+}
+
+.input-group input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 8px rgba(255,255,255,0.3);
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 45px;
+}
+
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.toggle-password:focus {
+  outline: none;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.error-msg {
+  background: rgba(255, 0, 0, 0.2);
+  color: #ff4d4f;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .login-wrapper-split {
+    flex-direction: column;
+  }
+  .login-image-side {
+    height: 40vh;
+  }
+  .login-form-side {
+    height: 60vh;
+  }
+}
